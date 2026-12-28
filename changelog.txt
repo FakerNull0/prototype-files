@@ -1,5 +1,5 @@
-/version \100~
----
+\version /100~
+-----
 -lms system
 -fixed original bugs and problems
 -revamped protocol
