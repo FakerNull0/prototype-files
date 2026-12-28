@@ -1,0 +1,13 @@
+{
+    "tag_name": "100",
+    "assets": [
+        {
+            "name": "DisasterWin.zip",
+            "url": "https://github.com/FakerNull0/prototype-files/releases/download/110/DisasterWin.zip"
+        },
+        {
+            "name": "ServerWin.zip",
+            "url": "https://github.com/FakerNull0/prototype-files/releases/download/110/DisasterServer.zip"
+        }
+    ]
+}
