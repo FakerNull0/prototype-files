@@ -3,4 +3,4 @@
 -lms system
 -fixed original bugs and problems
 -revamped protocol
--configuratable server (gamejolt description)
+-configuratable server
