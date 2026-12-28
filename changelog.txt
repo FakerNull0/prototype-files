@@ -4,3 +4,7 @@
 -fixed original bugs and problems
 -revamped protocol
 -configuratable server
+
+@major hotfix~
+---
+-exeller indicator fix (if duo like sonic.exe and exeller)
