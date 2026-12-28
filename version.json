@@ -1,3 +1,4 @@
+
 {
     "tag_name": "100",
     "assets": [
@@ -7,7 +8,7 @@
         },
         {
             "name": "ServerWin.zip",
-            "url": "https://github.com/FakerNull0/prototype-files/releases/download/100/DisasterServer.zip"
+            "url": "https://github.com/FakerNull0/prototype-files/releases/download/100/ServerWin.zip"
         }
     ]
 }
