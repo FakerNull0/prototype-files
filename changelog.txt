@@ -7,4 +7,5 @@
 
 @major hotfix~
 ---
--exeller indicator fix (if duo like sonic.exe and exeller)
+-exeller indicator fix
+(if duo like sonic.exe and exeller)
